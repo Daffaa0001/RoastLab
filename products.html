@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoastLab - Katalog Produk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="RoastLab" class="logo-img">
+            </a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Product</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-section">
+        <div class="container">
+            <h2 class="section-title">Katalog Beans</h2>
+            <p class="section-subtitle">Temukan karakter rasa favoritmu</p>
+            
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <img src="img/arabica-gayo.jpg" alt="Arabica Gayo" class="product-img">
+                    <div class="product-name-pill">Arabica Gayo</div>
+                    <span class="product-price">Rp 150.000 / 500gr</span>
+                    <div class="product-actions">
+                        <button class="btn-detail" onclick="openModal('Arabica Gayo', '150.000', 'Salah satu kopi terbaik Indonesia dari dataran tinggi Aceh. Memiliki body yang tebal dengan acidity rendah, sangat cocok untuk pecinta kopi klasik.', 'Low', 'Giling Basah', 'Spice, Dark Chocolate, Earthy', 'img/arabica-gayo.jpg')">Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-order">Pesan</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/sumatra-mandheling.jpg" alt="Sumatra Mandheling" class="product-img">
+                    <div class="product-name-pill">Sumatra Mandheling</div>
+                    <span class="product-price">Rp 250.000 / 500gr</span>
+                    <div class="product-actions">
+                        <button class="btn-detail" onclick="openModal('Sumatra Mandheling', '250.000', 'Kopi legendaris dengan profil rasa yang intens. Dikenal di seluruh dunia karena rasa syrupy body.', 'Low', 'Semi Washed', 'Herbal, Cedar Wood, Tobacco', 'img/sumatra-mandheling.jpg')">Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-order">Pesan</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/arabica-kintamani.jpg" alt="Arabica Kintamani" class="product-img">
+                    <div class="product-name-pill">Bali Kintamani</div>
+                    <span class="product-price">Rp 120.000 / 500gr</span>
+                    <div class="product-actions">
+                        <button class="btn-detail" onclick="openModal('Bali Kintamani', '120.000', 'Tumbuh di tanah vulkanik Bali, unik karena ditanam tumpang sari dengan pohon jeruk.', 'High (Bright)', 'Full Washed', 'Citrus, Orange Peel, Brown Sugar', 'img/arabica-kintamani.jpg')">Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-order">Pesan</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/house-blend.jpg" alt="House Blend" class="product-img">
+                    <div class="product-name-pill">RoastLab Blend</div>
+                    <span class="product-price">Rp 200.000 / 500gr</span>
+                    <div class="product-actions">
+                        <button class="btn-detail" onclick="openModal('House Blend', '200.000', 'Racikan rahasia (70% Arabica, 30% Robusta) khusus untuk Es Kopi Susu kekinian.', 'Low', 'Blend', 'Caramel, Nutty, Butter', 'img/house-blend.jpg')">Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-order">Pesan</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/toraja-sapan.jpg" alt="Toraja Sapan" class="product-img">
+                    <div class="product-name-pill">Toraja Sapan</div>
+                    <span class="product-price">Rp 180.000 / 500gr</span>
+                    <div class="product-actions">
+                        <button class="btn-detail" onclick="openModal('Toraja Sapan', '180.000', 'Kopi Sulawesi yang elegan. Dikenal dengan rasa yang sangat bersih (clean cup).', 'Medium', 'Fully Washed', 'Herbal, Ripe Fruit, Cinnamon', 'img/toraja-sapan.jpg')">Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-order">Pesan</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/vietnam-robusta.jpg" alt="Robusta Temanggung" class="product-img">
+                    <div class="product-name-pill">Robusta Jawa</div>
+                    <span class="product-price">Rp 90.000 / 500gr</span>
+                    <div class="product-actions">
+                        <button class="btn-detail" onclick="openModal('Robusta Temanggung', '90.000', 'Robusta Jawa terbaik. Memiliki kadar kafein tinggi dan rasa pahit mantap.', 'Very Low', 'Natural', 'Tobacco, Dark Cocoa, Rubber', 'img/vietnam-robusta.jpg')">Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-order">Pesan</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 80px; background-color: var(--bg-secondary); padding: 40px; border-radius: 15px; border: 1px solid var(--accent-gold);">
+                <h3 class="text-center" style="margin-bottom: 30px;">Panduan Seduh Singkat</h3>
+                <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; text-align: center;">
+                    <div style="flex: 1; min-width: 200px;">
+                        <span style="font-size: 30px;">🍶</span>
+                        <h4 style="color: var(--text-cream); margin-top:10px;">V60 / Filter</h4>
+                        <p style="font-size: 13px; color: var(--text-muted);">Gilingan: Medium | Suhu: 92°C <br> Ratio 1:15</p>
+                    </div>
+                    <div style="flex: 1; min-width: 200px;">
+                        <span style="font-size: 30px;">☕</span>
+                        <h4 style="color: var(--text-cream); margin-top:10px;">Espresso</h4>
+                        <p style="font-size: 13px; color: var(--text-muted);">Gilingan: Fine | Suhu: 90°C <br> Dose: 18gr</p>
+                    </div>
+                    <div style="flex: 1; min-width: 200px;">
+                        <span style="font-size: 30px;">🍵</span>
+                        <h4 style="color: var(--text-cream); margin-top:10px;">Tubruk</h4>
+                        <p style="font-size: 13px; color: var(--text-muted);">Gilingan: Fine/Medium | Suhu: 96°C <br> Ratio 1:12</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px;">
+                <h2 class="section-title" style="font-size: 28px;">Panduan Roast Level</h2>
+                <div class="features-grid" style="grid-template-columns: repeat(3, 1fr); gap: 20px;">
+                    <div class="feature-item">
+                        <h4 style="margin-bottom: 10px;">Light Roast</h4>
+                        <p>Warna coklat muda, kering (tidak berminyak). Karakter asam buah (acidity) tinggi, body ringan. Cocok untuk manual brew.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4 style="margin-bottom: 10px;">Medium Roast</h4>
+                        <p>Coklat sedang, seimbang antara acidity dan body. Rasa lebih manis (karamelisasi). Cocok untuk segala metode seduh.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4 style="margin-bottom: 10px;">Dark Roast</h4>
+                        <p>Coklat tua, permukaan berminyak. Rasa pahit (bitter) dominan, body tebal, acidity rendah. Cocok untuk espresso/kopi susu.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('img/banner.png'); background-size: cover; padding: 50px; border-radius: 15px; text-align: center; border: 1px solid var(--accent-gold);">
+                <h2 style="color: var(--accent-gold); margin-bottom: 15px;">Mitra Bisnis & Wholesale</h2>
+                <p style="color: #fff; max-width: 700px; margin: 0 auto 30px;">
+                    Anda pemilik Cafe, Restoran, atau Kantor? Dapatkan harga spesial grosir untuk pembelian rutin di atas 5kg/bulan. Kami juga menyediakan jasa konsultasi blend.
+                </p>
+                <a href="contact.html" class="btn-hero" style="background: transparent; color: #fff; border-color: #fff;">Hubungi Tim B2B</a>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-left">
+                <img id="m-img" src="" alt="Detail Kopi" class="modal-img">
+            </div>
+            <div class="modal-right">
+                <h2 class="modal-title" id="m-name">Nama Kopi</h2>
+                <p class="section-subtitle" style="text-align: left; margin-bottom: 20px;">Detail Spesifikasi</p>
+                
+                <div class="spec-row"><span class="spec-label">Harga:</span> <span class="spec-value" id="m-price">Rp 0</span></div>
+                <div class="spec-row"><span class="spec-label">Berat Bersih:</span> <span class="spec-value">500 Gram</span></div>
+                <div class="spec-row"><span class="spec-label">Acidity:</span> <span class="spec-value" id="m-acid">Medium</span></div>
+                <div class="spec-row"><span class="spec-label">Proses:</span> <span class="spec-value" id="m-proc">Washed</span></div>
+                <div class="spec-row"><span class="spec-label">Notes:</span> <span class="spec-value" id="m-notes">-</span></div>
+
+                <div style="margin-top: 20px; background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px;">
+                    <p style="font-size: 14px; line-height: 1.6;" id="m-desc">Deskripsi...</p>
+                </div>
+
+                <div class="modal-actions" style="margin-top: 25px; display: flex; gap: 10px;">
+                    <a href="#" id="m-wa-link" class="btn-order" style="flex: 2; font-size: 16px; text-align: center;" target="_blank">Order via WhatsApp</a>
+                    <button class="btn-detail" onclick="closeModal()" style="flex: 1; border-color: #777; color: #ccc;">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="img/logo.png" style="width: 80px; border-radius: 50%; border: 2px solid var(--accent-gold); margin-bottom: 15px;">
+                    <h4>RoastLab Indonesia</h4>
+                    <p>Kami berdedikasi untuk menghadirkan pengalaman kopi spesialti terbaik dari hulu ke hilir dengan transparansi penuh.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hubungi Kami</h4>
+                    <p>📍 Jl. Taman Surya No. 1, Surabaya</p>
+                    <p>📞 +62 8889 9911</p>
+                    <p>✉️ roastlab@gmail.com</p>
+                </div>
+            </div>
+            <div style="margin-top: 40px; font-size: 12px; color: #666; border-top: 1px solid #333; padding-top: 20px;">
+                &copy; 2025 RoastLab. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openModal(name, price, desc, acid, proc, notes, imgSrc) {
+            document.getElementById('m-name').innerText = name;
+            document.getElementById('m-price').innerText = "Rp " + price;
+            document.getElementById('m-desc').innerText = desc;
+            document.getElementById('m-acid').innerText = acid;
+            document.getElementById('m-proc').innerText = proc;
+            document.getElementById('m-notes').innerText = notes;
+            document.getElementById('m-img').src = imgSrc;
+            document.getElementById('m-wa-link').href = "https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC";
+            document.getElementById('productModal').style.display = "block";
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeModal() {
+            document.getElementById('productModal').style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('productModal')) closeModal();
+        }
+
+        function toggleMenu() { document.getElementById('nav-menu').classList.toggle('active'); }
+    </script>
+</body>
+</html>

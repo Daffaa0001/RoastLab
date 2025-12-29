@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoastLab - Hubungi Kami</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="RoastLab" class="logo-img">
+            </a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Product</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-section">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <p class="section-subtitle">Mari berdiskusi tentang kebutuhan kopi Anda</p>
+            
+            <div class="contact-container">
+                <div class="contact-form-box">
+                    <h3>Kirim Pesan</h3>
+                    <p style="margin-bottom: 25px; font-size: 14px; color: var(--text-muted);">
+                        Tertarik menjadi reseller atau custom blend untuk cafe Anda? Isi form di bawah ini.
+                    </p>
+                    
+                    <form>
+                        <div class="form-row" style="display:flex; gap:20px;">
+                            <div class="form-group" style="flex:1;">
+                                <label>Nama Lengkap</label>
+                                <input type="text" placeholder="Nama Anda">
+                            </div>
+                            <div class="form-group" style="flex:1;">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="email@contoh.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Subjek</label>
+                            <input type="text" placeholder="Cth: Penawaran Supply Cafe">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Pesan</label>
+                            <textarea rows="5" placeholder="Tuliskan detail kebutuhan Anda..."></textarea>
+                        </div>
+
+                        <button type="button" class="btn-submit">Kirim Pesan</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-side">
+                    <div class="info-box">
+                        <h4>📍 Lokasi Workshop</h4>
+                        <p>Jalan Taman Surya No. 1, Ketabang, Kecamatan Genteng, Surabaya.</p>
+                        <p style="font-size: 12px; color: #888; margin-top:5px;">(Tersedia kunjungan dengan janji temu)</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4>⏰ Jam Operasional</h4>
+                        <p>Senin - Jumat: 08.00 - 17.00 WIB</p>
+                        <p>Sabtu: 09.00 - 14.00 WIB</p>
+                    </div>
+
+                    <div class="info-box" style="background: linear-gradient(45deg, #128C7E, #075E54); cursor: pointer; border:none;" onclick="window.open('https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC')">
+                        <h4 style="color: white; border-color: rgba(255,255,255,0.3);">📞 Komunitas WhatsApp</h4>
+                        <p style="font-size: 13px; color: #eee;">Klik disini untuk bergabung grup. Dapatkan info promo dan stok fresh roast terbaru.</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4>✉️ Kontak Langsung</h4>
+                        <p>Email: roastlab@gmail.com</p>
+                        <p>Phone: +62 8889 9911</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-section" style="margin-top: 60px;">
+                <h3 class="section-title" style="font-size: 28px; margin-bottom: 30px;">FAQ</h3>
+                
+                <div class="features-grid">
+                    <div class="feature-item" style="text-align: left; padding: 25px;">
+                        <h4 style="font-size: 18px;">Bisa Request Grind Size?</h4>
+                        <p>Bisa! Tulis di catatan saat order: Biji utuh, Giling Halus (Espresso), atau Kasar (V60).</p>
+                    </div>
+                    <div class="feature-item" style="text-align: left; padding: 25px;">
+                        <h4 style="font-size: 18px;">Berapa Lama Pengiriman?</h4>
+                        <p>Jatim 1 hari, Jabodetabek 2-3 hari. Luar pulau Jawa estimasi 3-5 hari kerja.</p>
+                    </div>
+                    <div class="feature-item" style="text-align: left; padding: 25px;">
+                        <h4 style="font-size: 18px;">Apakah Ada Harga Grosir?</h4>
+                        <p>Ya, untuk pembelian di atas 5kg kami memberikan harga khusus wholesale.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="img/logo.png" style="width: 80px; border-radius: 50%; border: 2px solid var(--accent-gold); margin-bottom: 15px;">
+                    <h4>RoastLab Indonesia</h4>
+                    <p>Kami berdedikasi untuk menghadirkan pengalaman kopi spesialti terbaik dari hulu ke hilir dengan transparansi penuh.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hubungi Kami</h4>
+                    <p>📍 Jl. Taman Surya No. 1, Surabaya</p>
+                    <p>📞 +62 8889 9911</p>
+                    <p>✉️ roastlab@gmail.com</p>
+                </div>
+            </div>
+            <div style="margin-top: 40px; font-size: 12px; color: #666; border-top: 1px solid #333; padding-top: 20px;">
+                &copy; 2025 RoastLab. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

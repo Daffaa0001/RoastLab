@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoastLab - Artisan Coffee Roastery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="RoastLab" class="logo-img">
+            </a>
+            
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Product</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Taste the Purest Roast</h2>
+            <p>RoastLab menghadirkan kurasi biji kopi terbaik nusantara, disangrai dengan dedikasi tinggi untuk memunculkan profil rasa yang mewah dan autentik.</p>
+            <a href="products.html" class="btn-hero">Lihat Koleksi</a>
+        </div>
+    </section>
+
+    <section class="page-section bg-darker">
+        <div class="container">
+            <h2 class="section-title">Farm to Cup Journey</h2>
+            <p class="section-subtitle">Dedikasi kami di setiap tahapan</p>
+
+            <div class="timeline-wrapper">
+                <div class="timeline-steps">
+                    <div class="t-step">
+                        <div class="t-icon">🍒</div>
+                        <h4>Sourcing</h4>
+                        <p>Bekerja langsung dengan petani lokal untuk mendapatkan ceri merah terbaik.</p>
+                    </div>
+                    <div class="t-step">
+                        <div class="t-icon">🔥</div>
+                        <h4>Roasting</h4>
+                        <p>Menggunakan mesin roasting modern dengan profil suhu yang presisi.</p>
+                    </div>
+                    <div class="t-step">
+                        <div class="t-icon">⚖️</div>
+                        <h4>Cupping</h4>
+                        <p>Quality control ketat oleh Q-Grader untuk memastikan konsistensi rasa.</p>
+                    </div>
+                    <div class="t-step">
+                        <div class="t-icon">☕</div>
+                        <h4>Brewing</h4>
+                        <p>Siap diseduh menjadi secangkir kopi nikmat di tangan Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section">
+        <div class="container">
+            <h2 class="section-title">Keunggulan Kami</h2>
+            <p class="section-subtitle">Mengapa pecinta kopi memilih RoastLab</p>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="feature-icon">🌿</span>
+                    <h3>Premium Beans Only</h3>
+                    <p>Hanya menggunakan biji grade-1 yang lolos seleksi cacat fisik dan rasa (cupping score 80+).</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🔥</span>
+                    <h3>Artisan Roasting</h3>
+                    <p>Disangrai batch kecil (small batch) oleh roaster bersertifikat untuk menjaga konsistensi profil rasa.</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🚀</span>
+                    <h3>Fast Fresh Delivery</h3>
+                    <p>Kami menjamin kopi dikirim dalam masa "Golden Age" (3-14 hari setelah roasting) untuk aroma maksimal.</p>
+                </div>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number">4+</span>
+                    <span class="stat-label">Tahun Pengalaman</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Mitra Petani</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10k+</span>
+                    <span class="stat-label">Pack Terjual</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section bg-darker">
+        <div class="container">
+            <h2 class="section-title">Best Seller</h2>
+            <p class="section-subtitle">Pilihan favorit minggu ini</p>
+            
+            <div class="home-product-wrapper">
+                <div class="product-card" style="flex: 0 1 350px;">
+                    <img src="img/arabica-gayo.jpg" alt="Gayo" class="product-img">
+                    <div class="product-name-pill">Arabica Gayo</div>
+                    <span class="product-price">Rp 150.000</span>
+                    <div class="product-actions">
+                        <a href="products.html" class="btn-detail">Lihat Detail</a>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" class="btn-order">Beli</a>
+                    </div>
+                </div>
+
+                <div class="product-card" style="flex: 0 1 350px;">
+                    <img src="img/house-blend.jpg" alt="House Blend" class="product-img">
+                    <div class="product-name-pill">House Blend</div>
+                    <span class="product-price">Rp 200.000</span>
+                    <div class="product-actions">
+                        <a href="products.html" class="btn-detail">Lihat Detail</a>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" class="btn-order">Beli</a>
+                    </div>
+                </div>
+
+                <div class="product-card" style="flex: 0 1 350px;">
+                    <img src="img/vietnam-robusta.jpg" alt="Robusta" class="product-img">
+                    <div class="product-name-pill">Robusta Temanggung</div>
+                    <span class="product-price">Rp 90.000</span>
+                    <div class="product-actions">
+                        <a href="products.html" class="btn-detail">Lihat Detail</a>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" class="btn-order">Beli</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-20" style="margin-top: 50px;">
+                <a href="products.html" class="btn-hero" style="font-size: 14px; padding: 12px 40px; background: transparent; color: var(--accent-gold);">Lihat Semua Produk</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="quote-section">
+        <div class="container">
+            <p class="quote-text">"Coffee connects us in so many ways – to each other, to our senses, and to the earth that supports the coffee trees."</p>
+            <p class="quote-author">— ROHAN MARLEY</p>
+        </div>
+    </div>
+
+    <section class="page-section">
+        <div class="container">
+            <h2 class="section-title">RoastLab Experience</h2>
+            <p class="section-subtitle">Lebih dari sekadar meminum kopi</p>
+
+            <div class="workshop-container">
+                <div class="workshop-img">
+                    <div class="workshop-overlay">
+                        <h3 style="color: white; margin-bottom: 5px;">Public Roastery Tour</h3>
+                        <p style="font-size: 14px; color: #ddd;">Setiap Sabtu & Minggu | 09.00 - 12.00</p>
+                    </div>
+                </div>
+                <div class="workshop-content">
+                    <h3>Belajar Kopi dari Ahlinya</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 20px;">
+                        Ingin tahu rahasia di balik secangkir kopi nikmat? Gabung kelas dasar barista kami atau ikuti sesi *public cupping* gratis.
+                    </p>
+                    <ul class="workshop-list">
+                        <li><span>✓</span> Basic Manual Brewing Class</li>
+                        <li><span>✓</span> Introduction to Coffee Roasting</li>
+                        <li><span>✓</span> Latte Art for Home Brewer</li>
+                        <li><span>✓</span> Business Consultancy</li>
+                    </ul>
+                    <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" class="btn-detail" style="display: inline-block; padding: 10px 30px;">Daftar Kelas</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section bg-darker">
+        <div class="container">
+            <h2 class="section-title">Journal Kopi</h2>
+            <p class="section-subtitle">Wawasan seputar dunia kopi</p>
+
+            <div class="features-grid">
+                <div class="feature-item" style="text-align: left;">
+                    <h4 style="color: var(--accent-gold); margin-bottom: 10px;">Manual Brew vs Espresso</h4>
+                    <p>Apa bedanya? Manual brew menonjolkan karakter asli biji kopi dengan rasa yang lebih bersih, sedangkan espresso menghasilkan rasa yang intens.</p>
+                </div>
+                <div class="feature-item" style="text-align: left;">
+                    <h4 style="color: var(--accent-gold); margin-bottom: 10px;">Pentingnya Fresh Roast</h4>
+                    <p>Kopi memiliki 'nyawa' maksimal 45 hari setelah sangrai. Setelah itu, aroma dan gas CO2 akan hilang, membuat rasanya menjadi datar.</p>
+                </div>
+                <div class="feature-item" style="text-align: left;">
+                    <h4 style="color: var(--accent-gold); margin-bottom: 10px;">Cara Simpan Biji Kopi</h4>
+                    <p>Hindari udara, kelembapan, panas, dan cahaya. Simpan di wadah kedap udara (airtight) dan jangan simpan di kulkas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section">
+        <div class="container">
+            <h2 class="section-title">Testimoni</h2>
+            <p class="section-subtitle">Apa kata penikmat kopi RoastLab?</p>
+            
+            <div class="features-grid">
+                <div class="feature-item" style="text-align: left; border-left: 4px solid var(--accent-gold);">
+                    <p style="font-style: italic;">"House blend-nya konsisten banget. Crema tebal, rasa nutty-nya dapet. Langganan buat supply kedai saya."</p>
+                    <h4 style="margin-top: 20px; font-size: 18px;">- Budi Santoso, Owner KopiSenja</h4>
+                </div>
+                <div class="feature-item" style="text-align: left; border-left: 4px solid var(--accent-gold);">
+                    <p style="font-style: italic;">"Nyobain Gayo wine process-nya, luar biasa. Notes buahnya keluar banget pas diseduh V60. Worth the price!"</p>
+                    <h4 style="margin-top: 20px; font-size: 18px;">- Sarah, Home Brewer</h4>
+                </div>
+                <div class="feature-item" style="text-align: left; border-left: 4px solid var(--accent-gold);">
+                    <p style="font-style: italic;">"Packing aman banget pake valve + ziplock. Pengiriman ke Jakarta cepet cuma 2 hari sampe."</p>
+                    <h4 style="margin-top: 20px; font-size: 18px;">- Andi, Jakarta</h4>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 80px;">
+                <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: #666;">Dipercaya Oleh</p>
+                <div class="clients-wrapper">
+                    <span class="client-name">CAFE SENJA</span>
+                    <span class="client-name">KopiKulo</span>
+                    <span class="client-name">MorningBrew</span>
+                    <span class="client-name">Hotel Merdeka</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="page-section bg-darker">
+        <div class="container">
+            <div class="newsletter-section">
+                <h2 style="margin-bottom: 10px; color: var(--accent-gold);">Bergabung dengan Komunitas</h2>
+                <p style="color: #ccc; max-width: 600px; margin: 0 auto;">
+                    Dapatkan info promo eksklusif, undangan event cupping gratis, dan rilis beans langka langsung ke WhatsApp Anda.
+                </p>
+                <form class="newsletter-form">
+                    <input type="text" class="newsletter-input" placeholder="Masukkan Nomor WhatsApp Anda...">
+                    <button class="newsletter-btn">GABUNG CLUB</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="img/logo.png" style="width: 80px; border-radius: 50%; border: 2px solid var(--accent-gold); margin-bottom: 15px;">
+                    <h4>RoastLab Indonesia</h4>
+                    <p>Kami berdedikasi untuk menghadirkan pengalaman kopi spesialti terbaik dari hulu ke hilir dengan transparansi penuh.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hubungi Kami</h4>
+                    <p>📍 Jl. Taman Surya No. 1, Surabaya</p>
+                    <p>📞 +62 8889 9911</p>
+                    <p>✉️ roastlab@gmail.com</p>
+                </div>
+            </div>
+            <div style="margin-top: 40px; font-size: 12px; color: #666; border-top: 1px solid #333; padding-top: 20px;">
+                &copy; 2025 RoastLab. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('nav-menu');
+            nav.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>
